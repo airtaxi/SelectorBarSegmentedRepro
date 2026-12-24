@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Window
+    x:Class="SelectorBarRepro.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="SelectorBar repro">
+    <SelectorBar
+        HorizontalAlignment="Center"
+        VerticalAlignment="Center"
+        Padding="-1">
+        <SelectorBarItem IsSelected="True" Text="Item 1" />
+        <SelectorBarItem Text="Item 2" />
+        <SelectorBarItem Text="Item 3" />
+    </SelectorBar>
+</Window>
